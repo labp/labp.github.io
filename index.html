@@ -21,8 +21,6 @@
     <link href='https://api.tiles.mapbox.com/mapbox.js/v2.2.1/mapbox.css' rel='stylesheet' />
 
     <!-- Additional fonts -->
-    <!--<link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Raleway:400,300,700' type='text/css'>-->
-    <!--<link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700' type='text/css'>-->
     <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Carlito:300,400,600,700' type='text/css'>
 
     <!-- FONT AWESOME (for Twitter Icon) -->
@@ -54,6 +52,12 @@
             let host = "ftz.htwk-leipzig.de";
             return name + "@" + host;
         }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('[data-mail-first][data-mail-last]').forEach(function (el) {
+                el.textContent = mailAddress(el.dataset.mailFirst, el.dataset.mailLast);
+            });
+        });
     </script>
 </head>
 
@@ -215,8 +219,8 @@
             <ul>
                 <li>Bianca Reichardt & Juliane Bauer: <em>Kamera-basierte Messung von Laufzeitunterschieden zwischen rPPG-Signalen in unterschiedlichen Gesichtsregionen</em>, Bachelorarbeit.</li>
                 <li>Lukas Kuhlisch: <em>Entwicklung eines alternativen Systems zur Erfassung von Bewegungsabläufen bei der Flächen-Dekontamination</em>, Bachelorarbeit.</li>
-                <li>Anne Mehlhorn: <em>Entwicklung von Verfahren zur automatisierten Bewertung und Visualisierung elektrokardiographischer Daten</em>, Bachelorarbeit.</li>
-                <li>Niels Hesselbarth: <em>Implementierung und Evaluation von Verfahren zur Blutdruckschätzung aus photoplethysmographischen und elektrokardiographischen Signalen</em>, Bachelorarbeit.</li>
+                <li>Anne Mehlhorn: <em>Entwicklung von Verfahren zur automatisierten Bewertung und Visualisierung elektrokardiografischer Daten</em>, Bachelorarbeit.</li>
+                <li>Niels Hesselbarth: <em>Implementierung und Evaluation von Verfahren zur Blutdruckschätzung aus photoplethysmographischen und elektrokardiografischen Signalen</em>, Bachelorarbeit.</li>
                 <li>Gunnar Nitzold: <em>Entwicklung eines Systems zur optischen Erfassung von Bewegungsabläufen bei der Flächen-Dekontamination</em>, Bachelorarbeit.</li>
                 <li>Arvid Goldau: <em>Entwicklung eines Embedded Systems zur Realisierung echtzeitfähiger signalabhängiger Prozessbeeinflussungen an Werkzeugmaschinen sowie einer adaptiven Geräteeinheit</em>, Masterarbeit.</li>
                 <li>Martin Würkner: <em>Entwicklung eines Embedded System zur webbasierten Darstellung von Signalen einer Werkzeugmaschine sowie eines adaptiven Gerätes</em>, Masterarbeit.</li>
@@ -435,7 +439,7 @@
                         NA-Online Toolbox: <a target="_blank" href="https://github.com/labp/na-online_ow-toolbox">https://github.com/labp/na-online_ow-toolbox</a>
 
                         <img src="img/na-online.png" style="display:block;margin-left:auto;margin-right:auto;" alt="">
-                        Das Bild zeigt einen Screenshot der NA-Online-Toolbox. Die einzelnen Blöcke der Signalverarbeitungskette (rechts oben) können individuell konfiguriert werden (rechts unten). Die vorverarbeiten EEG/MEG-Signale (links oben) können im Sensorraum dargestellt werden (links unten). Nach weiterer Verarbeitung und Mittelung der mehrerer Reizantworten auf den experimentellen Stimulus (Mitte oben) kann eine Quellenrekonstruktion während der Messung durchgeführt und auf der individuellen Gehirnoberfläche dargestellt werden (Mitte unten).<br><br>
+                        Das Bild zeigt einen Screenshot der NA-Online-Toolbox. Die einzelnen Blöcke der Signalverarbeitungskette (rechts oben) können individuell konfiguriert werden (rechts unten). Die vorverarbeiten EEG/MEG-Signale (links oben) können im Sensorraum dargestellt werden (links unten). Nach weiterer Verarbeitung und Mittlung der mehrerer Reizantworten auf den experimentellen Stimulus (Mitte oben) kann eine Quellenrekonstruktion während der Messung durchgeführt und auf der individuellen Gehirnoberfläche dargestellt werden (Mitte unten).<br><br>
 
                         Gern können Sie sich für Fragen auch direkt an uns wenden, <a href="#kontakt">nehmen Sie einfach Kontakt mit uns auf</a>.
                     </div>
@@ -480,7 +484,7 @@
                         Einer unserer F&E-Schwerpunkte ist die Entwicklung von Sensorsystemen, in dessen Rahmen wir unter anderem unterschiedliche Sensorik und Sensorsysteme zur Messung von Biosignalen und Vitalparametern entwickeln. Ein Ergebnis dieser Arbeiten ist ein Messsystem zur Erforschung des Complex-Regional-Pain-Syndrome (CRPS). <br><br>
 
                         CRPS ist eine chronische neurologische Erkrankung, die als Symptome vor allem Durchblutungsstörungen, Ödeme, Hautveränderungen und starke Schmerzen verursacht. Forschungsergebnisse zeigen, dass die Analyse von Temperaturwerten der rechten und linken Körperhälfte im Vergleich zur Umgebungstemperatur einen Hinweis auf das
-                        Vorliegen von CRPS gibt (Krumanova et al., Long-term skin temperature measurements – A practical diagnostic tool in complex regional pain syndrome“, Pain 2008, 140(1), 8-22). Für eine Diagnose müssen diese Temperaturwerte daher mit einem geeigneten Messsystem bestimmt werden.<br><br>
+                        Vorliegen von CRPS gibt (Krumanova et al., Long-term skin temperature measurements – A practical diagnostic tool in complex regional pain syndrome, Pain 2008, 140(1), 8-22). Für eine Diagnose müssen diese Temperaturwerte daher mit einem geeigneten Messsystem bestimmt werden.<br><br>
 
                         Am Laboratory for Biosignal Processing wurde im Rahmen des vom Bundesministerium für Wirtschaft und Energie geförderten Projektes "System zur simultanen Echtzeitmessung peripher-physiologischer Signale" (SEMEPS, Förderkennzeichen KF2180213KJ2) gemeinsam mit dem Projektpartner <a href=https://www.mrc-systems.de/>MRC Systems GmbH</a> ein CRPS-Messsystem entwickelt. Das System besteht aus einer Masterstation und zwei Sensormodulen, mit denen jeweils zwei Temperatursignale abgeleitet werden können. Die Sensormodule werden i.d.R. am linken und rechten Handgelenk angebracht und sollen dabei die üblicherweise äußerst schmerzempfindlichen Patienten so wenig wie möglich belasten. Die anfallenden Daten werden per Funk an die Masterstation und damit an den Analyserechner übertragen.
 
@@ -538,14 +542,9 @@
                     <a href="https://www.dsv.org/" target="_blank"><img src="logo/Logo_Deutscher_Segler-Verband.png" alt="" /></a>
 	            </div>
 				<div class="kooprow">
-					<a href="https://www.bmwgroup-werke.com/leipzig/de.html" target="_blank"><img src="logo/BMWWerkLeipzig.png" alt="" /></a>
+					<a href="https://www.bmwgroup-werke.com/leipzig/de.html" target="_blank"><img src="logo/BMW_Group_2021.png" alt="" /></a>
 	      	        <a href="https://www.siemens.de" target="_blank"><img src="logo/siemens.png" alt="" /></a>
 	      	        <a href="https://www.conoscope.de/" target="_blank"><img src="logo/conoscope.png" alt="" /></a>
-	            </div>
-				<div class="kooprow">
-					<a href="https://www.mrc-systems.de/" target="_blank"><img src="logo/mrcsystems.png" alt="" /></a>
-	      	        <a href="https://www.nel.de/" target="_blank"><img src="logo/nel.png" alt="" /></a>
-	      	        <a href="https://www.cws.com/en/cleanroom/cleanroom-cleaning" target="_blank"><img src="logo/profi-con.png" alt="" /></a>
 	            </div>
 				<div class="kooprow">
 					<a href="https://www.sport.uni-halle.de/arbeitsbereiche/bewegungswissenschaft/" target="_blank"><img src="logo/MLU_Doppelsiegel-zentriert_2020.png" alt="" /></a>
@@ -557,9 +556,14 @@
 	            </div>
 				<div class="kooprow">
 					<a href="https://www.helios-gesundheit.de/index.php?id=5672" target="_blank"><img src="logo/Herzzentrum_Leipzig_logo.png" alt="" /></a>
-	      	        <a href="https://www.helios-gesundheit.de/standorte-angebote/firmenkunden/hhi/" target="_blank"><img src="logo/LHI_logo.jpg" alt="" /></a>
+	      	        <a href="https://www.helios-gesundheit.de/standorte-angebote/firmenkunden/hhi/" target="_blank"><img src="logo/LHI_logo.png" alt="" /></a>
 	      	        <a href="https://www.uniklinikum-leipzig.de/" target="_blank"><img src="logo/uniklinik-leipzig.png" alt="" /></a>
 				</div>
+                <div class="kooprow">
+                    <a href="https://www.mrc-systems.de/" target="_blank"><img src="logo/mrc-logo.gif" alt="" /></a>
+                    <a href="https://www.nel.de/" target="_blank"><img src="logo/nel.png" alt="" /></a>
+                    <a href="https://www.cws.com/en/cleanroom/cleanroom-cleaning" target="_blank"><img src="logo/CWS_Corporate_Logo.png" alt="" /></a>
+                </div>
 			</div>			  
 		</div>
     </section>
@@ -575,7 +579,7 @@
                     <h3>Prof. Dr.-Ing. Mirco Fuchs</h3>
                     <strong>Wissenschaftlicher Leiter</strong><br>
                     Tel. +49 341 3076 3104<br>
-                    <script>document.write(mailAddress("mirco", "fuchs"));</script>&nbsp;(<a href="fuchs.asc">GPG-Key</a>)<br>
+                    <span data-mail-first="mirco" data-mail-last="fuchs"></span>&nbsp;(<a href="fuchs.asc">GPG-Key</a>)<br>
                     <a href="https://www.xing.com/profile/Mirco_Fuchs" target="_blank"><i class="fa fa-xing-square fa-2x" aria-hidden="true"></i></a>&nbsp;
                 </div>
             </div>
@@ -586,7 +590,7 @@
                     <h3>Patrick Frenzel, M.Sc.</h3>
                     <strong>Wissenschaftlicher Mitarbeiter</strong><br>
                     Tel. +49 341 3076 3130<br>
-                    <script>document.write(mailAddress("patrick", "frenzel"));</script>
+                    <span data-mail-first="patrick" data-mail-last="frenzel"></span>
                 </div>
             </div>
 
@@ -596,7 +600,7 @@
                     <h3>Daniel Matthes, M.Sc.</h3>
                     <strong>Wissenschaftlicher Mitarbeiter</strong><br>
 	                Tel. +49 341 3076 3208<br>
-                    <script>document.write(mailAddress("daniel", "matthes"));</script>
+                    <span data-mail-first="daniel" data-mail-last="matthes"></span>
                 </div>
             </div>
 
@@ -606,7 +610,7 @@
                     <h3>Jannik Sobisch, M.Sc.</h3>
                     <strong>Wissenschaftlicher Mitarbeiter</strong><br>
                     <strong>Doktorand</strong><br>
-                    <script>document.write(mailAddress("jannik", "sobisch"));</script>
+                    <span data-mail-first="jannik" data-mail-last="sobisch"></span>
                 </div>
             </div>
 		
@@ -616,7 +620,7 @@
                     <h3>Julian Thomas Ziegler, M.Sc.</h3>
                     <strong>Wissenschaftlicher Mitarbeiter</strong><br>
                     <strong>Doktorand</strong><br>
-                    <script>document.write(mailAddress("julian", "ziegler"));</script>
+                    <span data-mail-first="julian" data-mail-last="ziegler"></span>
                 </div>
             </div>
 
@@ -666,7 +670,7 @@
             <div class="column">
                 <strong>Post:</strong><br />
                 HTWK Leipzig<br />
-                c/o Laboratory for Biosignal Processing<br />
+                Laboratory for Biosignal Processing<br />
                 Campus Eilenburger Straße<br />
                 Postfach 30 11 66<br />
                 04251 Leipzig<br /><br />
