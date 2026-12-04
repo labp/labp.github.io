@@ -93,5 +93,29 @@ $(document).ready(function (){
         }
 	});
 
+    //automatic image slider
+    var currentIndex = 0;
+    var slides = $('.slider-content');
+    var dots = $('.slider-dot');
+    if (slides.length) {
+        var maxIndex = slides.length - 1;
+
+        function showSlide(index) {
+            currentIndex = index;
+            slides.removeClass('active');
+            slides.eq(currentIndex).addClass('active');
+            dots.removeClass('active').removeAttr('aria-current');
+            dots.eq(currentIndex).addClass('active').attr('aria-current', 'true');
+        }
+
+        dots.on('click', function () {
+            showSlide($(this).index());
+        });
+
+        setInterval(function () {
+            showSlide(currentIndex >= maxIndex ? 0 : currentIndex + 1);
+        }, 6000);
+    }
+
 });
 
