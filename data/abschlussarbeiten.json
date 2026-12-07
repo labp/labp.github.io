@@ -1,0 +1,392 @@
+[
+  {
+    "name": "Max Tschirschwitz",
+    "jahr": "in Bearbeitung",
+    "typ": "Praxisforschungsprojekt",
+    "thema": "Aufbereitung und Annotation von Videodaten sowie Recherche von SOTA-Methoden zur Eventdetektion im Handball"
+  },
+  {
+    "name": "Toni Volker Schoechert",
+    "jahr": "in Bearbeitung",
+    "typ": "Praxisforschungsprojekt",
+    "thema": "Evaluierung von Modellen zur Keypoint-Detektion an Skulls und Riemen"
+  },
+  {
+    "name": "Maxim Bockermann",
+    "jahr": "in Bearbeitung",
+    "typ": "Bachelorarbeit",
+    "thema": "Extraktion normalisierter Bewegungsdaten als Grundlage zur Klassifikation von Bewegungsmustern im Handball auf Basis von Videoaufnahmen"
+  },
+  {
+    "name": "Julian Thomas Ziegler",
+    "jahr": "in Bearbeitung",
+    "typ": "Dissertation",
+    "thema": "Untersuchung KI-gestützter Methoden für spatio-temporale Bewegungsanalyse in Sport- und Gesundheitsanwendungen"
+  },
+  {
+    "name": "Jannik Sobisch",
+    "jahr": "in Bearbeitung",
+    "typ": "Dissertation",
+    "thema": "Untersuchung von Verfahren und Methoden zur KI-basierten Diagnostik struktureller Erkrankungen des Gehirns"
+  },
+  {
+    "name": "Ngoc Duc Hoang",
+    "jahr": "2026",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung und Implementierung von Algorithmen zur Bestimmung der Schlagfrequenz- und Geschwindigkeitsprofile im Kanu-Rennsport aus Drohnenvideoaufnahmen"
+  },
+  {
+    "name": "Oleksandr Bilyy",
+    "jahr": "2026",
+    "typ": "Bachelorarbeit",
+    "thema": "Spatial reconstruction and metric measurement of the camera trajectory from moving camera footage in indoor environments"
+  },
+  {
+    "name": "Sebastian Stier",
+    "jahr": "2026",
+    "typ": "Masterarbeit",
+    "thema": "Adaption eines Deep Learning Verfahrens zur automatischen Spielfeldregistrierung im Fußball auf den Handballsport"
+  },
+  {
+    "name": "Finn Gerdts",
+    "jahr": "2026",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung und Implementierung von Algorithmen zur videobasierten Bestimmung der Schlagfrequenz- und Geschwindigkeitsprofile von Mannschaftsbooten im Kanu-Rennsport"
+  },
+  {
+    "name": "Clemens Berkenhoff",
+    "jahr": "2026",
+    "typ": "Masterarbeit",
+    "thema": "Modellbasierte, interaktive 3D-Visualisierung von Handballszenen anhand auf dem Spielfeld 2D-lokalisierter Spielerinnen und Spieler und zugehöriger 2.5D-Poseninformationen"
+  },
+  {
+    "name": "Paul Jürgens",
+    "jahr": "2025",
+    "typ": "Masterarbeit",
+    "thema": "Aufbau, Inbetriebnahme und Erprobung eines DOBOT Magician, Praxisforschungsprojekt"
+  },
+  {
+    "name": "Julian Thomas Ziegler",
+    "jahr": "2025",
+    "typ": "Masterarbeit",
+    "thema": "Towards robust and accurate camera calibration for automated 2d tactical view generation from live football broadcasts"
+  },
+  {
+    "name": "Paula Schlegel",
+    "jahr": "2025",
+    "typ": "Masterarbeit",
+    "thema": "Konzept und Erprobung einer App-basierten Videodatenanalyse in einer Client-Server-Anwendung am Beispiel der Technikbewertung im Kanu-Rennsport im Nachwuchsbereich"
+  },
+  {
+    "name": "Bianca Reichard",
+    "jahr": "2024",
+    "typ": "Dissertation",
+    "thema": "Untersuchung von Methoden und Verfahren zur automatischen, kontinuierlichen Schmerzerfassung in klinischen Anwendungen"
+  },
+  {
+    "name": "Toni Volker Schoechert",
+    "jahr": "2024",
+    "typ": "Bachelorarbeit",
+    "thema": "Bestimmung von Schlagfrequenzprofilen anhand von Videodaten im Kanu-Rennsport"
+  },
+  {
+    "name": "Linda Vogel",
+    "jahr": "2024",
+    "typ": "Masterarbeit",
+    "thema": "Erprobung von KI-Modellen zur videobasierten Fahrtechnikanalyse im Rudern"
+  },
+  {
+    "name": "Henrietta Estorff",
+    "jahr": "2024",
+    "typ": "Masterarbeit",
+    "thema": "Untersuchungen zur automatischen Bestimmung von Szenen- und Posenmarkern als Grundlage für vergleichende Streckenabschnittszeitanalysen im Kanu-Slalom"
+  },
+  {
+    "name": "Nico Tietze",
+    "jahr": "2024",
+    "typ": "Bachelorarbeit",
+    "thema": "Realisierung eines Demonstrators zur kamerabasierten Erfassung von Vitalparametern und Kopfposen mithilfe eines digitalen Spiegels"
+  },
+  {
+    "name": "Simon Langner",
+    "jahr": "2024",
+    "typ": "Bachelorarbeit",
+    "thema": "Untersuchung von Segmentierungsverfahren für Anwendungen im Kanu-Rennsport"
+  },
+  {
+    "name": "Sarah Rockstroh",
+    "jahr": "2024",
+    "typ": "Masterarbeit",
+    "thema": "Erkennung von Schlagereignissen im Kanu-Rennsport mit Machine-Learning-Methoden"
+  },
+  {
+    "name": "Jannis Brakel",
+    "jahr": "2023",
+    "typ": "Bachelorarbeit",
+    "thema": "Erkennung von Bahnbegrenzungen im Kanu-Rennsport"
+  },
+  {
+    "name": "Julian Thomas Ziegler",
+    "jahr": "2023",
+    "typ": "Bachelorarbeit",
+    "thema": "Erprobung eines RL-Ansatzes zur Bauteilerkennung"
+  },
+  {
+    "name": "Maja Sester",
+    "jahr": "2022",
+    "typ": "Masterarbeit",
+    "thema": "Automatische Detektion von Paddellinie und Handpositionen in Bildsequenzen für Technikanalysen im Kanu-Rennsport"
+  },
+  {
+    "name": "Paul Rudi Serdack",
+    "jahr": "2022",
+    "typ": "Masterarbeit",
+    "thema": "Implementierung und Evaluation der PPG-basierten Blutdruckklassifikation mithilfe von Deep-Learning-Verfahren"
+  },
+  {
+    "name": "Franz Seebach",
+    "jahr": "2022",
+    "typ": "Masterarbeit",
+    "thema": "Evaluierung einer kamerabasierten, markerlosen Skelettdatenerfassung zur Bewertung und Live-Rückkopplung der Ergonomie von Körperposen"
+  },
+  {
+    "name": "Matthew Leighton",
+    "jahr": "2022",
+    "typ": "Bachelorarbeit",
+    "thema": "Feasibility of Automated Bird’s Eye View Estimation Using Person Detection in Indoor Bakery Scenes"
+  },
+  {
+    "name": "Clemens Seeger",
+    "jahr": "2022",
+    "typ": "Bachelorarbeit",
+    "thema": "Implementierung und Evaluierung eines maschinellen Lernverfahrens zur Vorhersage der globalen Solarstrahlung am Boden mittels Satellitenbeobachtungen"
+  },
+  {
+    "name": "Marie-Sophie von Braun",
+    "jahr": "2019",
+    "typ": "Bachelorarbeit",
+    "thema": "Anwendung und Optimierung von Deep-Learning-Verfahren zur automatischen Bestimmung trainingswissenschaftlicher Parameter aus Videodaten im Kanurennsport"
+  },
+  {
+    "name": "Romy Spangenberg",
+    "jahr": "2019",
+    "typ": "Masterarbeit",
+    "thema": "Entwicklung und Evaluierung von Methoden für eine automatisierte, kontinuierliche Vermessung von Wildtieren in Stereo-Videodaten"
+  },
+  {
+    "name": "Peter Hornik",
+    "jahr": "2019",
+    "typ": "Bachelorarbeit",
+    "thema": "Optimierung von Metaparametern beim Training von Convolutional Neural Networks"
+  },
+  {
+    "name": "Bianca Reichard",
+    "jahr": "2019",
+    "typ": "Masterarbeit",
+    "thema": "Evaluierung von Verfahren zur kontinuierlichen Schmerzerfassung auf Basis kontaktlos erfasster Vital- und Aktivitätsdaten"
+  },
+  {
+    "name": "Robert Fromm",
+    "jahr": "2019",
+    "typ": "Masterarbeit",
+    "thema": "Entwicklung und Erprobung eines Konzeptes zur Realisierung einer miniaturisierten Multisensorplattform zur synchronen Erfassung von Mehrkanalvideo- und Sensordaten"
+  },
+  {
+    "name": "Fabian Ohlig",
+    "jahr": "2019",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung eines Softwaremoduls zur Klassifikation von Körperposen auf Basis von 2D-Skelettdaten"
+  },
+  {
+    "name": "Fabian Schrumpf",
+    "jahr": "2019",
+    "typ": "Dissertation",
+    "thema": "Konzeption eines Verfahrens zur ähnlichkeitsbasierten hierarchischen Cluster-Analyse von Vitaldaten und dessen Validierung am Beispiel von Schmerzmittelgaben nach herzchirurgischen Eingriffen"
+  },
+  {
+    "name": "Piet Wagner",
+    "jahr": "2018",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung und Evaluierung von Bildanalyseverfahren zur Extraktion von Trainingsparametern aus Videodaten im Kanurennsport"
+  },
+  {
+    "name": "Jakob Timm",
+    "jahr": "2018",
+    "typ": "Masterarbeit",
+    "thema": "Aufbau und Evaluierung eines Trackingsystems zur Erfassung von Bewegungsabläufen bei der Flächendekontamination"
+  },
+  {
+    "name": "Leo Wawrzyniak",
+    "jahr": "2018",
+    "typ": "Bachelorarbeit",
+    "thema": "Untersuchungen zur kamerabasierten Mimikerfassung mithilfe am Körper getragener Sensorik auf Basis eines Fischaugenobjektives"
+  },
+  {
+    "name": "Maik Schälicke",
+    "jahr": "2018",
+    "typ": "Masterarbeit",
+    "thema": "Evaluierung, Test und Optimierung von Convolutional Neural Networks zur Haltungserkennung aus 2D-Bilder"
+  },
+  {
+    "name": "Max Pfeiffer",
+    "jahr": "2017",
+    "typ": "Bachelorarbeit",
+    "thema": "Aufbau und Evaluierung eines Sensorsystems für die Prozessanalyse bei Dekontaminationsvorgängen"
+  },
+  {
+    "name": "Tom Schönfelder",
+    "jahr": "2017",
+    "typ": "Masterarbeit",
+    "thema": "Verfahren zur 3D-Haltungserfassung aus Videodaten in Echtzeit"
+  },
+  {
+    "name": "Christoph Mönch",
+    "jahr": "2017",
+    "typ": "Masterarbeit",
+    "thema": "Entwicklung eines Demonstrationssystems für intraoperatives, multimodales Schmerzmonitoring"
+  },
+  {
+    "name": "Robert Fromm",
+    "jahr": "2017",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung eines Kamera-basierten Point-of-Care-Demonstrationssystems"
+  },
+  {
+    "name": "Franz Anders",
+    "jahr": "2017",
+    "typ": "Masterarbeit",
+    "thema": "Visualisierung kontinuierlicher, multimodaler Schmerz-Scores am Beispiel akustischer Signale"
+  },
+  {
+    "name": "Andre Hering",
+    "jahr": "2017",
+    "typ": "Masterarbeit",
+    "thema": "Energieeffiziente Implementierung von kryptografischen Verfahren für eingebettete Systeme"
+  },
+  {
+    "name": "Georg Rokita",
+    "jahr": "2017",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung eines Low-cost-Gateways für ein Low-Power-Wide-Area-Network"
+  },
+  {
+    "name": "Bianca Reichardt & Juliane Bauer",
+    "jahr": "2016",
+    "typ": "Bachelorarbeit",
+    "thema": "Kamera-basierte Messung von Laufzeitunterschieden zwischen rPPG-Signalen in unterschiedlichen Gesichtsregionen"
+  },
+  {
+    "name": "Lukas Kuhlisch",
+    "jahr": "2016",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung eines alternativen Systems zur Erfassung von Bewegungsabläufen bei der Flächen-Dekontamination"
+  },
+  {
+    "name": "Anne Mehlhorn",
+    "jahr": "2016",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung von Verfahren zur automatisierten Bewertung und Visualisierung elektrokardiografischer Daten"
+  },
+  {
+    "name": "Niels Hesselbarth",
+    "jahr": "2016",
+    "typ": "Bachelorarbeit",
+    "thema": "Implementierung und Evaluation von Verfahren zur Blutdruckschätzung aus photoplethysmographischen und elektrokardiografischen Signalen"
+  },
+  {
+    "name": "Gunnar Nitzold",
+    "jahr": "2016",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung eines Systems zur optischen Erfassung von Bewegungsabläufen bei der Flächen-Dekontamination"
+  },
+  {
+    "name": "Arvid Goldau",
+    "jahr": "2016",
+    "typ": "Masterarbeit",
+    "thema": "Entwicklung eines Embedded Systems zur Realisierung echtzeitfähiger signalabhängiger Prozessbeeinflussungen an Werkzeugmaschinen sowie einer adaptiven Geräteeinheit"
+  },
+  {
+    "name": "Martin Würkner",
+    "jahr": "2016",
+    "typ": "Masterarbeit",
+    "thema": "Entwicklung eines Embedded System zur webbasierten Darstellung von Signalen einer Werkzeugmaschine sowie eines adaptiven Gerätes"
+  },
+  {
+    "name": "Christoph Mönch",
+    "jahr": "2015",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung einer Software zur Erfassung der Herzfrequenz mittels remote Photoplethysmographie"
+  },
+  {
+    "name": "Thomas Goldermann",
+    "jahr": "2014",
+    "typ": "Bachelorarbeit",
+    "thema": "Audiobasierte Erkennung von Atemgeräuschen"
+  },
+  {
+    "name": "Matthias Jahn",
+    "jahr": "2014",
+    "typ": "Bachelorarbeit",
+    "thema": "Methoden zur Erfassung von Bewegungen mittels Inertialsensoren"
+  },
+  {
+    "name": "Markus Neubert",
+    "jahr": "2014",
+    "typ": "Bachelorarbeit",
+    "thema": "Validierung eines Mehrkamera-Systems zur markerlosen Bewegungserfassung für ein Ergonomie-Feedback in Echtzeit"
+  },
+  {
+    "name": "Max Bach",
+    "jahr": "2014",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung und Erprobung eines Systems zur berührungslosen Erfassung der Herzfrequenz"
+  },
+  {
+    "name": "Fabian Schrumpf",
+    "jahr": "2014",
+    "typ": "Masterarbeit",
+    "thema": "Implementierung und Evaluation moderner Quelllokalisierungsverfahren auf Basis der Bayesschen Inferenz"
+  },
+  {
+    "name": "Vivian Ehrlich",
+    "jahr": "2014",
+    "typ": "Bachelorarbeit",
+    "thema": "Integration eines Beamformer-Verfahrens in eine EEG/MEG-Onlineverarbeitungstoolbox"
+  },
+  {
+    "name": "Riko Maschke",
+    "jahr": "2014",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung und Integration von Regions-of-Interest bei der Echtzeitanalyse von Gehirnaktivität aus EEG- und MEG-Signalen"
+  },
+  {
+    "name": "Sebastian Spieß",
+    "jahr": "2012",
+    "typ": "Masterarbeit",
+    "thema": "Konzept zur Implementierung digitaler Spiegel auf Basis einer eingebetteten Signalverarbeitungsplattform und Realisierung zweier Beispielanwendungen im kognitionswissenschaftlichen Kontext"
+  },
+  {
+    "name": "Patrick Frenzel",
+    "jahr": "2011",
+    "typ": "Masterarbeit",
+    "thema": "Entwicklung von Hard- und Softwarekomponenten zur Realisierung drahtloser EKG- und EEG-Module als Basis multimodaler Analysen peripherphysiologischer Daten"
+  },
+  {
+    "name": "Tim Kähler",
+    "jahr": "2011",
+    "typ": "Masterarbeit",
+    "thema": "Laufzeitkonfguration einer prioritätsorientierten, CPU/GPU basierten Filter-Pipeline zur Verarbeitung hochkanaliger EEG/MEG-Daten auf Basis der Visualisierungsplattform OpenWalnut"
+  },
+  {
+    "name": "Martin Speer",
+    "jahr": "2010",
+    "typ": "Bachelorarbeit",
+    "thema": "Entwicklung eines Systemkonzeptes für drahtlos energieautarke Sensoren zur Ableitung und Übertragung physiologischer Signale"
+  },
+  {
+    "name": "Andreas Friedrich",
+    "jahr": "2010",
+    "typ": "Bachelorarbeit",
+    "thema": "Implementierung GPU-basierter Algorithmen zur Lokalisierung und Visualisierung von Hirnaktivität aus EEG/MEG-Daten in Echtzeit"
+  }
+]

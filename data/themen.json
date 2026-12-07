@@ -1,0 +1,48 @@
+[
+  {
+    "titel": "Anwendungen im Sport",
+    "spalten": 4,
+    "unterthemen": [
+      "Kamerabasierte Zwischenzeitanalyse im Kanu-Slalom",
+      "Technik- und Renntaktikanalyse im Kanu-Rennsport",
+      "Video- und sensorbasierte Technikanalyse im Rudern",
+      "Videodatenanalyse im Tischtennis",
+      "Videodatenanalyse im Kite-Surfen",
+      "Kamerabasierte Erfassung von Vitalparametern im Sportschießen",
+      "Kamerabasierte Analyse von Bewegungsmustern"
+    ]
+  },
+  {
+    "titel": "Bezug zur Medizin",
+    "spalten": 2,
+    "unterthemen": [
+      "Videobasierten Analyse bei Autismus-Spektrum-Störungen",
+      "KI-basierte Aneurysmen-Segmentierung",
+      "Deep-Learning basierte Blutdruckbestimmung"
+    ]
+  },
+  {
+    "titel": "Kontextübergreifende Themen",
+    "spalten": 3,
+    "unterthemen": [
+      "Evaluierung von Posenerkennungs- und Objektsegmentierungsverfahren (Pose-Machine & Mask R-CNN vs. YOLO v8)",
+      "Automatische Kalibrierung von Mehrkamerasystemen",
+      "CV-Anwendungen unter Windows-Subsystem-for-Linux"
+    ]
+  },
+  {
+    "titel": "Themen mit unmittelbarem Lehrbezug",
+    "spalten": 3,
+    "unterthemen": [
+      "Demo und Praktikum für eine Hyperspektralkamera",
+      "Demo und Praktikum für eine Pan-Tilt-Zoom-Kamera"
+    ]
+  },
+  {
+    "titel": "Bezug zu Architektur und Bau",
+    "spalten": 6,
+    "unterthemen": [
+      "Reinforcement-Learning zum Entwurf optimaler Verbindungselemente im Holzbau"
+    ]
+  }
+]

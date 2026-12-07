@@ -250,7 +250,7 @@ nav ul li.active a {
 }
 
 .panel > .panel-heading {
-  background-color: #404142;
+  background-color: #606162;
   background-image: none;
 }
 
@@ -344,4 +344,159 @@ nav ul li.active a {
 
   .section { padding:130px 0; }
   .slider { height: 300px; }
+}
+
+/* Themen-Kachelfeld (Praktika & Graduierungsarbeiten) */
+.themen-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-flow: dense;
+  gap: 8px;
+  margin: 0 0 2em 0;
+}
+
+.themen-kachel {
+  background: #606162;
+  color: #ffffff;
+  border-radius: 0;
+  padding: 18px 20px;
+  box-sizing: border-box;
+}
+
+.themen-kachel--spalten-2 { grid-column: span 2; }
+.themen-kachel--spalten-3 { grid-column: span 3; }
+.themen-kachel--spalten-4 { grid-column: span 4; }
+.themen-kachel--spalten-6 { grid-column: span 6; }
+
+.themen-kachel h3 {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0 0 10px 0;
+  padding: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.themen-kachel ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.5em;
+  font-size: 18px;
+}
+
+.themen-kachel li {
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+@media only screen and (max-width: 991px) {
+  .themen-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .themen-kachel--spalten-2,
+  .themen-kachel--spalten-3,
+  .themen-kachel--spalten-4,
+  .themen-kachel--spalten-6 {
+    grid-column: span 4;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .themen-grid {
+    grid-template-columns: 1fr;
+  }
+  .themen-kachel--spalten-2,
+  .themen-kachel--spalten-3,
+  .themen-kachel--spalten-4,
+  .themen-kachel--spalten-6 {
+    grid-column: span 1;
+  }
+  .themen-kachel h3 {
+    white-space: normal;
+  }
+}
+
+/* Abschlussarbeiten */
+.jahr-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 21px 0;
+}
+
+.jahr-button {
+  font-family: 'Carlito', Arial, sans-serif;
+  font-size: 16px;
+  padding: 6px 14px;
+  border: 1px solid #606162;
+  border-radius: 5px;
+  background: transparent;
+  color: #606162;
+  cursor: pointer;
+}
+
+.jahr-button:hover {
+  border: 1px solid #606162;
+  background: #606162;
+  color: #ffffff;
+}
+.jahr-button.aktiv {
+  border: 1px solid #b9cf25;
+  background: #b9cf25;
+  color: #ffffff;
+}
+
+.abschluss-liste {
+  margin: 0;
+}
+
+.arbeit {
+  padding: 12px 0;
+  border-bottom: 1px solid #606162;
+}
+
+.abschluss-liste .arbeit:first-child {
+  padding-top: 0;
+}
+
+.arbeit-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 18px;
+  row-gap: 4px;
+  font-size: 18px;
+}
+
+.arbeit-name {
+  color: #404142;
+  font-weight: 700;
+}
+
+.arbeit-jahr,
+.arbeit-typ {
+  color: #666666;
+}
+
+.arbeit-thema {
+  margin: 4px 0 0 0;
+  font-style: italic;
+  color: #333333;
+}
+
+@media only screen and (max-width: 600px) {
+  .jahr-nav {
+    gap: 5px;
+  }
+  .jahr-button {
+    font-size: 14px;
+    padding: 4px 8px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .jahr-nav {
+    margin-bottom: 24px;
+  }
 }
