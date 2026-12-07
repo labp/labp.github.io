@@ -500,3 +500,49 @@ nav ul li.active a {
     margin-bottom: 24px;
   }
 }
+
+/* Publikationen */
+.publikationen-liste {
+  margin: 0;
+}
+
+.publikation {
+  padding: 12px 0;
+  border-bottom: 1px solid #606162;
+}
+
+.publikationen-liste .publikation:first-child {
+  padding-top: 0;
+}
+
+.publikation-text {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5em;
+}
+
+.publikation-jahr {
+  white-space: nowrap;
+}
+
+.publikation-titel {
+  font-style: italic;
+}
+
+.publikation-quelle {
+  color: #666666;
+}
+
+.publikation-quelle a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.publikation-quelle a:hover {
+  color: #1a6e00;
+}
+
+.abschluss-liste .arbeit:last-child,
+.publikationen-liste .publikation:last-child {
+  border-bottom: none;
+}

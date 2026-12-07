@@ -1,0 +1,296 @@
+[
+  {
+    "jahr": "2026",
+    "autoren": "J Sobisch, J Myers, M Fuchs, Ž Bizjak",
+    "titel": "Towards Well-Connected Retina Segmentation: A Fully Differentiable Endpoint Connectivity Loss (DECL)",
+    "quelle": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3686973"
+  },
+  {
+    "jahr": "2026",
+    "autoren": "J Ziegler, D Matthes, P Frenzel, M Fuchs",
+    "titel": "AuxFlow: Anchor-grounded homography estimation through flow-guided auxiliary points for Soccer field registration and player localization",
+    "quelle": "Computer Vision and Image Understanding, 104662",
+    "url": "https://doi.org/10.1016/j.cviu.2026.104662"
+  },
+  {
+    "jahr": "2026",
+    "autoren": "J Ziegler, D Matthes, F Gerdts, P Frenzel, T Warnke, M Englert, T Koevari, M Fuchs",
+    "titel": "Velocity and stroke rate reconstruction of canoe sprint team boats based on panned and zoomed video recordings",
+    "quelle": "arXiv preprint arXiv:2602.22941",
+    "url": "https://arxiv.org/abs/2602.22941"
+  },
+  {
+    "jahr": "2026",
+    "autoren": "J Sobisch, J Ziegler, C Dijoux, F Schmidt-Kleespies, A Stahr, M Fuchs",
+    "titel": "Accelerating Buckling Load Factor Prediction in Timber Frame Walls Using an Encoder–Decoder Surrogate Model",
+    "quelle": "Buildings 16 (12), 2424",
+    "url": "https://doi.org/10.3390/buildings16122424"
+  },
+  {
+    "jahr": "2026",
+    "autoren": "J Myers, J Sobisch, J Ziegler, M Fuchs, Ž Špiclin, Ž Bizjak",
+    "titel": "Differentiable endpoint connectivity loss (DECL) for topological connectivity in 2D retinal vessel segmentation",
+    "quelle": "Medical Imaging 2026: Image Processing 13925, 442-447",
+    "url": "https://doi.org/10.1117/12.3085790"
+  },
+  {
+    "jahr": "2025",
+    "autoren": "V Lang, CTE Herrmann, M Fuchs, S Ihlenfeldt",
+    "titel": "Deep learning utilization for in-line monitoring of an additive co-extrusion process based on evaluation of laser profiler data",
+    "quelle": "Applied Sciences 15 (4), 1727",
+    "url": "https://doi.org/10.3390/app15041727"
+  },
+  {
+    "jahr": "2025",
+    "autoren": "D Matthes, P Frenzel, J Ziegler, T Warnke, T Kövari, M Fuchs",
+    "titel": "Reconstructing velocity profiles using scene geometry in panned and zoomed canoe sprint videos",
+    "quelle": "2025 IEEE International Workshop on Sport, Technology and Research (STAR), 78-83",
+    "url": "https://doi.org/10.1109/star66750.2025.11264798"
+  },
+  {
+    "jahr": "2025",
+    "autoren": "B Reichard, M Fuchs, K Bode",
+    "titel": "Continuous, Contactless, and Multimodal Pain Assessment During Surgical Interventions",
+    "quelle": "IEEE Open Journal of Engineering in Medicine and Biology",
+    "url": "https://doi.org/10.1109/ojemb.2025.3633051"
+  },
+  {
+    "jahr": "2025",
+    "autoren": "J Sturekova, P Kamencay, P Sykora, S Suchalova, D Matthes, M Fuchs",
+    "titel": "DySpect-Net: Neural Network Predicting Spectrum From Non-Uniformly Sampled Data",
+    "quelle": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2025.3606956"
+  },
+  {
+    "jahr": "2025",
+    "autoren": "J Ziegler, P Frenzel, M Fuchs",
+    "titel": "Utilizing Reinforcement Learning for Bottom-Up part-wise Reconstruction of 2D Wire-Frame Projections",
+    "quelle": "arXiv preprint arXiv:2503.16629",
+    "url": "https://arxiv.org/abs/2503.16629"
+  },
+  {
+    "jahr": "2024",
+    "autoren": "S Rockstroh, P Frenzel, D Matthes, K Schubert, D Wollburg, M Fuchs",
+    "titel": "Using deep neural networks to detect non-analytically defined expert event labels in canoe sprint force sensor signals",
+    "quelle": "2024 IEEE International Workshop on Sport, Technology and Research (STAR …",
+    "url": "https://doi.org/10.1109/star62027.2024.10635918"
+  },
+  {
+    "jahr": "2022",
+    "autoren": "F Schrumpf, PR Serdack, M Fuchs",
+    "titel": "Regression or Classification? Reflection on BP prediction from PPG data using Deep Neural Networks in the scope of practical applications",
+    "quelle": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition …",
+    "url": "https://doi.org/10.1109/cvprw56347.2022.00236"
+  },
+  {
+    "jahr": "2022",
+    "autoren": "B Reichard, F Schrumpf, F Anders, K Bode, M Fuchs",
+    "titel": "Camera-based Pain Assessment during Surgical Interventions.",
+    "quelle": "Current Directions in Biomedical Engineering 8 (2), 423",
+    "url": "https://doi.org/10.1515/cdbme-2022-1108"
+  },
+  {
+    "jahr": "2021",
+    "autoren": "F Schrumpf, P Frenzel, C Aust, G Osterhoff, M Fuchs",
+    "titel": "Assessment of non-invasive blood pressure prediction from ppg and rppg signals using deep learning",
+    "quelle": "Sensors 21 (18), 6022",
+    "url": "https://doi.org/10.3390/s21186022"
+  },
+  {
+    "jahr": "2021",
+    "autoren": "F Schrumpf, P Frenzel, C Aust, G Osterhoff, M Fuchs",
+    "titel": "Assessment of deep learning based blood pressure prediction from PPG and rPPG signals",
+    "quelle": "2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition …",
+    "url": "https://doi.org/10.1109/cvprw53098.2021.00423"
+  },
+  {
+    "jahr": "2021",
+    "autoren": "F Anders, AK Kalan, HS Kühl, M Fuchs",
+    "titel": "Compensating class imbalance for acoustic chimpanzee detection with convolutional recurrent neural networks",
+    "quelle": "Ecological Informatics 65, 101423",
+    "url": "https://doi.org/10.1016/j.ecoinf.2021.101423"
+  },
+  {
+    "jahr": "2021",
+    "autoren": "F Anders, M Hlawitschka, M Fuchs",
+    "titel": "Investigation of the Assessment of Infant Vocalizations by Laypersons",
+    "quelle": "arXiv preprint arXiv:2108.09205",
+    "url": "https://arxiv.org/abs/2108.09205"
+  },
+  {
+    "jahr": "2020",
+    "autoren": "F Anders, M Hlawitschka, M Fuchs",
+    "titel": "Automatic classification of infant vocalization sequences with convolutional neural networks",
+    "quelle": "Speech Communication 119, 36-45",
+    "url": "https://doi.org/10.1016/j.specom.2020.03.003"
+  },
+  {
+    "jahr": "2020",
+    "autoren": "MS von Braun, P Frenzel, C Käding, M Fuchs",
+    "titel": "Utilizing mask R-CNN for waterline detection in canoe sprint video analysis",
+    "quelle": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition …",
+    "url": "https://doi.org/10.1109/cvprw50498.2020.00446"
+  },
+  {
+    "jahr": "2020",
+    "autoren": "F Anders, M Hlawitschka, M Fuchs",
+    "titel": "Comparison of artificial neural network types for infant vocalization classification",
+    "quelle": "IEEE/ACM Transactions on Audio, Speech, and Language Processing 29, 54-67",
+    "url": "https://doi.org/10.1109/taslp.2020.3037414"
+  },
+  {
+    "jahr": "2019",
+    "autoren": "F Schrumpf, C Mönch, G Bausch, M Fuchs",
+    "titel": "Exploiting weak head movements for camera-based respiration detection",
+    "quelle": "2019 41st Annual International Conference of the IEEE Engineering in …",
+    "url": "https://doi.org/10.1109/embc.2019.8856387"
+  },
+  {
+    "jahr": "2018",
+    "autoren": "M Fuchs, P Wagner, G Bausch, P Frenzel",
+    "titel": "Kamerabasierte Erfassung von Skelettdaten und Vitalparametern",
+    "quelle": "Proceedings 19, 62-73",
+    "url": "https://doi.org/10.5771/9783840312908-62"
+  },
+  {
+    "jahr": "2018",
+    "autoren": "M Fuchs, B Maess, TR Knösche",
+    "titel": "Integration von Zusatzwissen über die Ähnlichkeit benachbarter Quellen in EEG/MEG-Quellenrekonstruktionsverfahren",
+    "quelle": "Workshop Biosignalverarbeitung 2018: Innovative Verarbeitung bioelektrischer …",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:eQOLeE2rZwMC"
+  },
+  {
+    "jahr": "2017",
+    "autoren": "F Schrumpf, G Bausch, M Sturm, M Fuchs",
+    "titel": "Similarity based hierarchical clustering of physiological parameters for the identification of health states-a feasibility study",
+    "quelle": "2017 39th Annual International Conference of the IEEE Engineering in …",
+    "url": "https://doi.org/10.1109/embc.2017.8036861"
+  },
+  {
+    "jahr": "2017",
+    "autoren": "M Fuchs",
+    "titel": "The smoothness constraint in spatially informed minimum norm approaches for the reconstruction of neuroelectromagnetic sources",
+    "quelle": "",
+    "url": "http://hdl.handle.net/21.11116/0000-0004-C098-7"
+  },
+  {
+    "jahr": "2017",
+    "autoren": "M Fuchs, B Maess, TR Knösche",
+    "titel": "Using functio-anatomical prior knowledge in linear EEG/MEG source reconstruction methods",
+    "quelle": "Jahrestagung der Biomedizinischen Technik und Dreiländertagung der …",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:MXK_kJrjxJIC"
+  },
+  {
+    "jahr": "2017",
+    "autoren": "M Fuchs, TR Knösche, B Maess",
+    "titel": "Using parcellation information in linear EEG/MEG source reconstruction",
+    "quelle": "International Conference on Basic and Clinical Multimodal Imaging (BaCI 2017)",
+    "url": "http://hdl.handle.net/21.11116/0000-0004-C1D4-2"
+  },
+  {
+    "jahr": "2016",
+    "autoren": "F Schrumpf, M Sturm, G Bausch, M Fuchs",
+    "titel": "Derivation of the respiratory rate from directly and indirectly measured respiratory signals using autocorrelation",
+    "quelle": "Current Directions in Biomedical Engineering 2 (1), 241-245",
+    "url": "https://doi.org/10.1515/cdbme-2016-0054"
+  },
+  {
+    "jahr": "2016",
+    "autoren": "F Schrumpf, M Sturm, G Bausch, M Fuchs",
+    "titel": "Bestimmung der Atemfrequenz aus direkt und indirekt abgeleiteten Respirationssignalen mittels Autokorrelation",
+    "quelle": "Proceedings of the Workshop Biosignal Processings, 1-4",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:0EnyYjriUFMC"
+  },
+  {
+    "jahr": "2014",
+    "autoren": "C Pieloth, TR Knösche, B Maess, M Fuchs",
+    "titel": "Online distributed source localization from EEG/MEG data",
+    "quelle": "Ternopil",
+    "url": "https://doi.org/10.47839/ijc.13.1.617"
+  },
+  {
+    "jahr": "2014",
+    "autoren": "C Pieloth, TR Knoesche, B Maess, M Fuchs",
+    "titel": "An Open Source Toolbox for Online EEG/MEG Data Processing and Source Imaging",
+    "quelle": "BIOMEDICAL ENGINEERING-BIOMEDIZINISCHE TECHNIK 59, S177-S177",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:YOwf2qJgpHMC"
+  },
+  {
+    "jahr": "2013",
+    "autoren": "C Pieloth, JM Pizarro, T Knösche, B Maess, M Fuchs",
+    "titel": "An online system for neuroelectromagnetic source imaging",
+    "quelle": "2013 IEEE 7th International Conference on Intelligent Data Acquisition and …",
+    "url": "https://doi.org/10.1109/idaacs.2013.6662687"
+  },
+  {
+    "jahr": "2013",
+    "autoren": "C Pieloth, T Knösche, B Maess, M Fuchs",
+    "titel": "A System for Online Neuroelectromagnetic Source Imaging.",
+    "quelle": "Biomedical Engineering/Biomedizinische Technik 58, 1",
+    "url": "https://doi.org/10.1515/bmt-2013-4177"
+  },
+  {
+    "jahr": "2012",
+    "autoren": "D Matthes, P Frenzel, M Fuchs",
+    "titel": "Synchronized measurement of peripheral physiological signals",
+    "quelle": "Biomedical Engineering/Biomedizinische Technik 57 (SI-1-Track-F), 663-663",
+    "url": "https://doi.org/10.1515/bmt-2012-4387"
+  },
+  {
+    "jahr": "2012",
+    "autoren": "M Fuchs, B Maess, TR Knösche",
+    "titel": "A Functio-Anatomical Inspired Source Covariance Estimate for Linear Reconstruction of EEG and MEG Generators",
+    "quelle": "",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:ufrVoPGSRksC"
+  },
+  {
+    "jahr": "2012",
+    "autoren": "M Fuchs, C Pieloth, JM Pizarro, TR Knösche, B Maess",
+    "titel": "A System for the Online Reconstruction of Distributed Sources from EEG and MEG data",
+    "quelle": "Biomedical Engineering/Biomedizinische Technik 57 (SI-1-Track-F), 674-674",
+    "url": "https://doi.org/10.1515/bmt-2012-4404"
+  },
+  {
+    "jahr": "ohne Jahr",
+    "autoren": "J Sobisch, M Fuchs, Ž Špiclin, Ž Bizjak",
+    "titel": "Decoupled Node Localization and Edge Assignment for Vascular Graph Reconstruction",
+    "quelle": "Stroke and neurovascular diseases Workshop on Imaging and Treatment CHallenges",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:dhFuZR0502QC"
+  },
+  {
+    "jahr": "ohne Jahr",
+    "autoren": "M Fuchs, B Maess, TR Knösche",
+    "titel": "Using Priors on Functio-Anatomical Similarity in EEG/MEG Source Analysis",
+    "quelle": "",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:3fE2CSJIrl8C"
+  },
+  {
+    "jahr": "ohne Jahr",
+    "autoren": "D Matthes, P Frenzel, M Fuchs",
+    "titel": "Modulares Messsystem zur Erfassung peripher-physiologischer Signale",
+    "quelle": "Kurzfassung der Beiträge IEEE Workshop, 10",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:5nxA0vEk-isC"
+  },
+  {
+    "jahr": "ohne Jahr",
+    "autoren": "D Matthes, P Frenzel, M Englert, J Marek, M Fuchs",
+    "titel": "Automatische Technikanalyse im Kanu-Rennsport",
+    "quelle": "",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:hqOjcs7Dif8C"
+  },
+  {
+    "jahr": "ohne Jahr",
+    "autoren": "M Fuchs, T Kaehler, TR Knösche, B Maess",
+    "titel": "System zur Online-Verarbeitung und-Analyse neuroelektromagnetischer Daten",
+    "quelle": "",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:qjMakFHDy7sC"
+  },
+  {
+    "jahr": "ohne Jahr",
+    "autoren": "M Fuchs, B Maess, TR Knösche",
+    "titel": "Integration von Zusatzwissen über die funktionale Ähnlichkeit be-nachbarter Quellen in EEG/MEG-Quellenrekonstruktionsverfahren",
+    "quelle": "",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=de&user=Lnac2sAAAAAJ&pagesize=100&citation_for_view=Lnac2sAAAAAJ:d1gkVwhDpl0C"
+  }
+]
