@@ -129,7 +129,7 @@ nav {
   position:fixed;
   z-index:100;
   background: #404142;
-  /*box-shadow: 0 5px 10px grey;*/
+  box-shadow: 0 5px 10px grey;
 }
 
 nav ul {
@@ -249,21 +249,6 @@ nav ul li.active a {
   margin-bottom: 15px;
 }
 
-.panel > .panel-heading {
-  background-color: #606162;
-  background-image: none;
-}
-
-.panel-heading a,
-.panel-heading a:hover {
-  color: #b9cf25;
-}
-
-.panel-heading h3 {
-  margin: 0;
-  padding: 0;
-}
-
 /* ----- image slider ----- */
 
 .slider {
@@ -360,7 +345,6 @@ nav ul li.active a {
   color: #ffffff;
   border-radius: 0;
   padding: 18px 20px;
-  box-sizing: border-box;
 }
 
 .themen-kachel--spalten-2 { grid-column: span 2; }
