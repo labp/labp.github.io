@@ -9,7 +9,7 @@
         var liste = document.getElementById('abschluss-liste');
         if (!nav || !liste) { return; }
 
-        fetch('data/abschlussarbeiten.json')
+        fetch('data/abschlussarbeiten.json', { cache: 'no-cache' })
             .then(function (response) {
                 if (!response.ok) { throw new Error('HTTP ' + response.status); }
                 return response.json();

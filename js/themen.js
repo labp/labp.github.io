@@ -5,7 +5,7 @@
         var container = document.getElementById('themen-kacheln');
         if (!container) { return; }
 
-        fetch('data/themen.json')
+        fetch('data/themen.json', { cache: 'no-cache' })
             .then(function (response) {
                 if (!response.ok) { throw new Error('HTTP ' + response.status); }
                 return response.json();

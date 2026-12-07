@@ -8,7 +8,7 @@
         var liste = document.getElementById('publikationen-liste');
         if (!nav || !liste) { return; }
 
-        fetch('data/publikationen.json')
+        fetch('data/publikationen.json', { cache: 'no-cache' })
             .then(function (response) {
                 if (!response.ok) { throw new Error('HTTP ' + response.status); }
                 return response.json();
