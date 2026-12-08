@@ -1,0 +1,41 @@
+name: Publikationen aktualisieren
+
+on:
+  schedule:
+    # Jeden 1. des Monats um 04:00 UTC
+    - cron: "0 4 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publikationen-aktualisieren
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Publikationen von Google Scholar abrufen
+        run: python3 scripts/update_publikationen.py
+
+      - name: Änderungen committen
+        run: |
+          if git diff --quiet -- data/publikationen.json; then
+            echo "Keine Änderungen an data/publikationen.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/publikationen.json
+          git commit -m "chore: Publikationen aus Google Scholar aktualisieren"
+          git push
