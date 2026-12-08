@@ -26,6 +26,11 @@ jobs:
           python-version: "3.12"
 
       - name: Publikationen von Google Scholar abrufen
+        env:
+          # Optional: Repo-Secret mit SerpAPI-Key (engine=google_scholar_author).
+          # Ohne Key wird Scholar direkt versucht; GitHub-Runner werden dort oft
+          # mit HTTP 403 blockiert, dann bleibt data/publikationen.json unverändert.
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python3 scripts/update_publikationen.py
 
       - name: Änderungen committen
