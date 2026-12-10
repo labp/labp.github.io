@@ -74,6 +74,34 @@ $(document).ready(function (){
 
     $('nav li a').navScroller();
 
+    var $navToggle = $('.nav-toggle');
+    var $navList = $('#nav-list');
+
+    $navToggle.on('click', function () {
+        var expanded = $navToggle.attr('aria-expanded') === 'true';
+        $navToggle.attr('aria-expanded', String(!expanded));
+        $navList.toggleClass('nav-open', !expanded);
+    });
+
+    $navList.on('click', 'a', function () {
+        $navToggle.attr('aria-expanded', 'false');
+        $navList.removeClass('nav-open');
+    });
+
+    $(document).on('click', function (event) {
+        if (!$(event.target).closest('nav').length) {
+            $navToggle.attr('aria-expanded', 'false');
+            $navList.removeClass('nav-open');
+        }
+    });
+
+    $(window).on('resize', function () {
+        if ($(window).width() > 900) {
+            $navToggle.attr('aria-expanded', 'false');
+            $navList.removeClass('nav-open');
+        }
+    });
+
     //section divider icon click gently scrolls to reveal the section
 
 	$(".sectiondivider").on('click', function(event) {
